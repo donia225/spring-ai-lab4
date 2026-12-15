@@ -43,7 +43,16 @@ J'ai créé une classe de service `ChatService` qui représente la logique méti
 3. **Appel au LLM :** Le `ChatClient` envoie l'historique des messages au LLM pour générer une réponse.
 4. **Ajout assistant :** La réponse générée est stockée dans la mémoire pour les prochaines interactions.
 
-### Création du controlleur REST
+### Création du contrôleur REST
+
+J'ai créé un contrôleur `ChatController` pour exposer notre API `/api/chat`. Il reçoit un `ChatRequest` contenant l'identifiant de la conversation et le message de l'utilisateur, puis appelle le service `ChatService` pour traiter le message et renvoyer la réponse du chatbot au format JSON.
+
+### Gestion des erreurs
+
+J'ai créé une classe GlobalExceptionHandler qui permet de gérer les erreurs de validation à l'aide de l'annotation `@ControllerAdvice`.
+
+
+
 
 
 
