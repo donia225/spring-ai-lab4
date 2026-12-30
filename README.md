@@ -51,6 +51,16 @@ J'ai créé un contrôleur `ChatController` pour exposer notre API `/api/chat`. 
 
 J'ai créé une classe GlobalExceptionHandler qui permet de gérer les erreurs de validation à l'aide de l'annotation `@ControllerAdvice`.
 
+### Test l'API avec Postman
+<img width="1436" height="892" alt="test-postman-chatbot1" src="https://github.com/user-attachments/assets/ed15cfd6-a790-4202-8c87-14361f3dffad" />
+
+<img width="1335" height="848" alt="test-postman-chatbot2" src="https://github.com/user-attachments/assets/d09f2939-c8ea-420c-887f-2f147d492a58" />
+
+
+
+
+
+
 
 
 
